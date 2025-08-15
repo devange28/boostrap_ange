@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="valentine">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuto DaisyUI</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-base-200">
+    <div class="drawer lg:drawer-open">  
+        <!-- pour les les elements se ferment automatiquement lorsquon quitte de l'un a l'autre  -->
+         <input type="checkbox" name="" id="drawer-toggle" class="drawer-toggle">
+         <!-- page content -->
+          <div class="drawer-content flex flex-col">
+        <!-- navbar -->
+    <div class="navbar bg-base-100 shadow-lg">
+        <div class="flex-none lg:hidden">
+            <label for="drawer-toggle" class="btn btn-square btn-ghost"> <!--btn-ghost permet de faire apparaitre ou disparaitre un element -->
+                <i class="fas fa-bars text-xl"></i>
+            </label>
+        </div>
+        <div class="flex-1">
+            <h1 class="text-xl font-bold" id="page-tittle">Dashboard</h1>
+        </div>
+        <div class="flex-none">
+            <div class="dropdown dropdown-end">
+                <div class="btn btn-ghost btn-circle avatar" tabindex="0" role="button">
+                    <div class="w-10 rounded">
+                        <i class="fas fa-user-circle text-2xl"></i>
+                    </div>
+                </div>
+                <ul class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-52 z-[1]">
+                <!-- dropdown permet d'afficher le menu deroulant -->
+                    <li>
+                        <a href=""><i class="fas fa-user mr-2"></i>Profile</a>
+                    </li>
+                    <li>
+                        <a href=""><i class="fas fa-cog mr-2"></i>Parametres</a>
+                    </li>
+                    <li>
+                        <a href=""><i class="fas fas fa-sign-out-alt mr-2"></i>Deconnexion</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main content -->
+     <main class="flex-1 p-6">
+        <!-- page d'acceuil -->
+         <section id="dashboard-page" class="page-section active">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap6">
+                <div class="lg:col-span-3">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                        <div class="stat bg-base-100 rounded-lg shadow"></div>
+                    </div>
+                </div>
+            </div>
+         </section>
+     </main>
+    </div>
+
+          </div>
+          
+           
+</body>
+</html>
